@@ -1,0 +1,136 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "suresh",
+        "profile_pic": "./src/assets/user1.jpg"
+      },
+      "image": "./src/assets/post1.jpg",
+      "caption": "Beautiful sunset 🌅 #Nature",
+      "likes": 1,
+      "liked": true,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Wow! Amazing shot! 📸"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        }
+      ],
+      "timestamp": "2025-02-11T14:30:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "sudhakar",
+        "profile_pic": "src/assets/user2.jpg"
+      },
+      "image": "src/assets/post2.jpg",
+      "caption": "Code + Coffee ☕💻 #DeveloperLife",
+      "likes": 251,
+      "liked": true,
+      "comments": [
+        {
+          "user": "dev_guru",
+          "comment": "Best combo ever 🔥"
+        }
+      ],
+      "timestamp": "2025-02-12T10:15:00Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "travel_king",
+        "profile_pic": "src/assets/user3.jpg"
+      },
+      "image": "src/assets/post3.jpg",
+      "caption": "Exploring mountains 🏔️ #Travel",
+      "likes": 431,
+      "liked": true,
+      "comments": [],
+      "timestamp": "2025-02-13T08:00:00Z"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "rahul",
+    "profile_pic": "./src/assets/user3.jpg"
+  },
+  "suggesstion": [
+    {
+      "id": "101",
+      "username": "suresh",
+      "profile_pic": "./src/assets/user1.jpg"
+    },
+    {
+      "id": "102",
+      "username": "sudhakar",
+      "profile_pic": "src/assets/user2.jpg"
+    },
+    {
+      "id": "103",
+      "username": "travel_king",
+      "profile_pic": "src/assets/user3.jpg"
+    },
+    {
+      "id": "104",
+      "username": "The king",
+      "profile_pic": "src/assets/user3.jpg"
+    },
+    {
+      "id": "105",
+      "username": "travel_kings",
+      "profile_pic": "src/assets/user3.jpg"
+    },
+    {
+      "id": "106",
+      "username": "king",
+      "profile_pic": "src/assets/user3.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "suresh",
+        "profile_pic": "./src/assets/user1.jpg"
+      },
+      "image": "/src/assets/s1.jpg",
+      "timestamp": "2025-02-11T14:30:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "sudhakar",
+        "profile_pic": "src/assets/user2.jpg"
+      },
+      "image": "/src/assets/s2.jpg",
+      "timestamp": "2025-02-12T10:15:00Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "travel_king",
+        "profile_pic": "src/assets/user3.jpg"
+      },
+      "image": "/src/assets/s3.jpg",
+      "timestamp": "2025-02-13T08:00:00Z"
+    }
+  ],
+  "followers": [
+    {
+      "id": "Ap_Gr9CQg-4",
+      "username": "suresh"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
